@@ -4,11 +4,13 @@
 
 <p align="center"><img src="https://shahilkadia.me/typing.svg" alt="AI System Architect: privacy-first tools and multi-agent systems" /></p>
 
+<!-- shields.io always draws white text on static badges, so the chips use the site's deep amber and bright amber icons. -->
+<!-- The LinkedIn logo is inlined as data because the icon set shields.io uses no longer carries it. -->
 <p align="center">
-  <a href="https://shahilkadia.me"><img src="https://img.shields.io/badge/shahilkadia.me-e0a458?style=flat-square&logo=safari&logoColor=1f2328&fontColor=1f2328" alt="shahilkadia.me" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/shahil-kadia"><img src="https://img.shields.io/badge/LinkedIn-e0a458?style=flat-square&logo=linkedin&logoColor=1f2328&fontColor=1f2328" alt="LinkedIn" /></a>
-  <a href="mailto:shahilkadia@gmail.com?subject=[portfolio]%20"><img src="https://img.shields.io/badge/Email-e0a458?style=flat-square&logo=gmail&logoColor=1f2328&fontColor=1f2328" alt="Email" /></a>&nbsp;
-  <a href="https://github.com/nexiouscaliver/dotfiles"><img src="https://img.shields.io/badge/dotfiles-e0a458?style=flat-square&logo=git&logoColor=1f2328&fontColor=1f2328" alt="dotfiles" /></a>
+  <a href="https://shahilkadia.me"><img src="https://img.shields.io/badge/shahilkadia.me-8f5b12?style=flat-square&logo=safari&logoColor=e0a458" alt="shahilkadia.me" /></a>
+  <a href="https://www.linkedin.com/in/shahil-kadia"><img src="https://img.shields.io/badge/LinkedIn-8f5b12?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjZTBhNDU4IiBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=&logoColor=e0a458" alt="LinkedIn" /></a>
+  <a href="mailto:shahilkadia@gmail.com?subject=[portfolio]%20"><img src="https://img.shields.io/badge/Email-8f5b12?style=flat-square&logo=gmail&logoColor=e0a458" alt="Email" /></a>
+  <a href="https://github.com/nexiouscaliver/dotfiles"><img src="https://img.shields.io/badge/dotfiles-8f5b12?style=flat-square&logo=gnubash&logoColor=e0a458" alt="dotfiles" /></a>
 </p>
 
 Consulting since August 2026, before that an AI developer intern from January 2025 to July 2026. The work splits two ways: software that runs entirely on your machine, and multi-agent systems that plan the work, check the result against reality instead of trusting it, and keep what they&nbsp;learned.
